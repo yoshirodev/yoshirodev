@@ -2,15 +2,15 @@
 
 **Information Technology Student at University of Nueva Caceres** | **Member of RoSa**
 
-> *code it until you make it* — and if no matter where you go, everyone is connected, you might as well build something worth connecting to.
+> *i jus wanna play let me play 
 
 ---
 
 ## About Me
 
-- Building software systems, experimenting with new technologies, and turning rough ideas into working code.
-- Spending downtime on bass and guitar, unwinding with games, and jumping into collaborative builds.
-- Treating every protocol, stack, and project like another layer of the Wired—curious about how things connect under the surface.
+- watching ILLIT
+- still watching ILLIT
+- prob playing idk
 
 ---
 
@@ -37,7 +37,7 @@
 
 ![GitHub Profile Views](https://komarev.com/ghpvc/?username=yoshirodev&style=for-the-badge)
 ![GitHub Followers](https://img.shields.io/github/followers/yoshirodev?style=for-the-badge)
-![RoSa Group](https://img.shields.io/badge/Org-Development%20Garage-blueviolet?style=for-the-badge)
+![RoSa Group](https://img.shields.io/badge/RoSaGroup%20Garage-blueviolet?style=for-the-badge)
 
 ---
 
