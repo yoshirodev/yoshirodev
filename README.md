@@ -21,13 +21,13 @@
 ## Languages & Technologies
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" width="13.5%" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" width="13.5%" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" width="13.5%" />
+  <img src="https://img.shields.io/badge/%20%20%20Java%20%20%20-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" width="13.5%" />
+  <img src="https://img.shields.io/badge/%20%20%20%20C%23%20%20%20%20-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" width="13.5%" />
+  <img src="https://img.shields.io/badge/%20%20Python%20%20-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" width="13.5%" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" width="13.5%" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" width="13.5%" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" width="13.5%" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" width="13.5%" />
+  <img src="https://img.shields.io/badge/%20%20HTML5%20%20%20-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" width="13.5%" />
+  <img src="https://img.shields.io/badge/%20%20%20CSS3%20%20%20-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" width="13.5%" />
+  <img src="https://img.shields.io/badge/%20%20%20PHP%20%20%20%20-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" width="13.5%" />
 </p>
 
 ---
