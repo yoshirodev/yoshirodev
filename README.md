@@ -91,18 +91,3 @@ prob playing resident evil or sum shii idk
 
 
 
-## GitHub Activity
-
-
-
-![yoshirodev's GitHub stats](https://github-readme-stats.vercel.app/api?username=yoshirodev&show_icons=true&count_private=true&theme=tokyonight&token=YOUR_TOKEN_HERE)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yoshirodev&layout=compact&theme=tokyonight)
-
-
-
----
-
-
-
-*Present day, present time.*
