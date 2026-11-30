@@ -8,9 +8,9 @@
 
 ## About Me
 
-- watching ILLIT
-- still watching ILLIT
-- prob playing idk
+- Listening ILLIT
+- still Listening to ILLIT
+- prob playing resident evil or sum shii idk
 
 ## WATCH THIS NOW
 [![ILLIT Logo](sunday.jpg)](http://www.youtube.com/watch?v=-01oDwXKSuE "ILLIT - Sunday Morning Official MV")
