@@ -12,6 +12,10 @@
 - still watching ILLIT
 - prob playing idk
 
+- Watch this
+[![ILLIT Logo](./assets/illit-logo.png)](http://www.youtube.com/watch?v=-01oDwXKSuE "ILLIT - Sunday Morning Official MV")
+[Watch ILLIT 'Sunday Morning' Official MV on YouTube](http://www.youtube.com/watch?v=-01oDwXKSuE)
+
 ---
 
 ## Languages & Technologies
