@@ -29,7 +29,6 @@
 ## Connect
 
 [![Instagram](https://img.shields.io/badge/Instagram-max_imum.occupancy120-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/max_imum.occupancy120)
-[![UNC School Account](https://img.shields.io/badge/UNC%20School%20Account-yoshi--UNC-0072C6?style=for-the-badge)](https://github.com/yoshi-UNC)
 
 ---
 
@@ -37,7 +36,7 @@
 
 ![GitHub Profile Views](https://komarev.com/ghpvc/?username=yoshirodev&style=for-the-badge)
 ![GitHub Followers](https://img.shields.io/github/followers/yoshirodev?style=for-the-badge)
-![RoSa Group](https://img.shields.io/badge/RoSaGroup%20Garage-blueviolet?style=for-the-badge)
+![RoSa Group](https://img.shields.io/badge/RoSa%20Group-blueviolet?style=for-the-badge)
 
 ---
 
