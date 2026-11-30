@@ -8,7 +8,7 @@
 
 ## About Me
 
-- Listening ILLIT
+- Listening to ILLIT
 - still Listening to ILLIT
 - prob playing resident evil or sum shii idk
 
