@@ -14,7 +14,7 @@
 
 ## WATCH THIS NOW
 
-[![ILLIT Logo](sunday.jpg)](http://www.youtube.com/watch?v=-01oDwXKSuE "ILLIT - Sunday Morning Official MV")
+[![ILLIT Logo](sunday1.jpg)](http://www.youtube.com/watch?v=-01oDwXKSuE "ILLIT - Sunday Morning Official MV")
 
 [Watch ILLIT 'Sunday Morning' Official MV on YouTube](http://www.youtube.com/watch?v=-01oDwXKSuE)
 
