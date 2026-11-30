@@ -1,8 +1,8 @@
 # yoshirodev
 
-**Information Technology Student at University of Nueva Caceres** | **Member of RoSa**
+**Information Technology Student at some University* | **Member of RoSa**
 
-> *i jus wanna play let me play 
+> i jus wanna play let me play 
 
 ---
 
